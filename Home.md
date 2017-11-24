@@ -1,5 +1,5 @@
-Learning resources:
-Ruby
-Node/JS
-General
-Mathematics
+### Learning resources:
+Ruby  
+Node/JS  
+General  
+Mathematics  
