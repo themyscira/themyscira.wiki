@@ -12,7 +12,7 @@
 [Learn Ruby by Example](https://www.learneroo.com/modules/61)   
 [Iridakos](http://iridakos.com/tutorials/)   
 https://www.thinkful.com/learn/ruby-on-rails-tutorial/ (rails)  
-#### Advanced
+#### Further
 [Ruby Study Notes](http://rubylearning.com/satishtalim/tutorial.html)   
 #### Reference
 [LearnXInYMinutes](https://learnxinyminutes.com/docs/ruby/)   
