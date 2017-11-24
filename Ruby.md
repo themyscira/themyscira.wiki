@@ -16,5 +16,5 @@ https://www.thinkful.com/learn/ruby-on-rails-tutorial/ (rails)
 [Ruby Study Notes](http://rubylearning.com/satishtalim/tutorial.html)   
 #### Reference
 [LearnXInYMinutes](https://learnxinyminutes.com/docs/ruby/)   
-[CodeCabulary](https://www.launchacademy.com/codecabulary/learn-ruby)   
+[Codecabulary](https://www.launchacademy.com/codecabulary/learn-ruby)   
 [Python Vs Ruby](https://github.com/mjhea0/python-ruby)   
