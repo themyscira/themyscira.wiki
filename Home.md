@@ -16,14 +16,23 @@ Implement an airport model (OOD/TDD):
 - There is an airport
 - Planes can land and take off
 - Passengers can enter the airport and then board the plane
-- Bad weather can affect landing and take-off
-#### Intermediate
-Build a clone of a well known website: twitter, instagram, yelp etc  
-Build a RockPaperScissors(LizardSpock) game  
-- Human vs Computer
-- Multiplayer  
+- Bad weather can affect landing and take-off  
 
-Build a card game: Poker, Blackjack  
+Implement a restaurant (OOD/TDD):
+- There is a restaurant
+- It has a menu
+- Customers can view the menu and select items
+- Customers can see their bill  
+
+Chatbot  
+#### Intermediate
+Clone a well known website: twitter, instagram, yelp etc  
+RockPaperScissors(LizardSpock): Human vs Computer / Multiplayer   
+Card game: Poker, Blackjack  
+Tic-Tac-Toe  
+Bank  
+News Feed  
+
 #### Mixed Level
 [Exercism](http://exercism.io/)   
 Lots of ideas at [karan/Projects](https://github.com/karan/Projects)   
