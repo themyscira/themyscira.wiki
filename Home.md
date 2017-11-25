@@ -19,6 +19,11 @@ Implement an airport model (OOD/TDD):
 - Bad weather can affect landing and take-off
 #### Intermediate
 Build a clone of a well known website: twitter, instagram, yelp etc  
+Build a RockPaperScissors(LizardSpock) game  
+- Human vs Computer
+- Multiplayer  
+
+Build a card game: Poker, Blackjack  
 #### Mixed Level
 [Exercism](http://exercism.io/)   
 Lots of ideas at [karan/Projects](https://github.com/karan/Projects)   
