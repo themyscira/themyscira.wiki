@@ -20,5 +20,5 @@ Implement an airport model (OOD/TDD):
 #### Intermediate
 Build a clone of a well known website: twitter, instagram, yelp etc  
 #### Mixed Level
-[Exercism](http://exercism.io/)
+[Exercism](http://exercism.io/)   
 Lots of ideas at [karan/Projects](https://github.com/karan/Projects)   
