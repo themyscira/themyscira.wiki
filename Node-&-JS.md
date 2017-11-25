@@ -1,4 +1,5 @@
 #### Beginner
+[The Modern Javascript Tutorial](https://javascript.info/)  
 [NodeSchool Workshopppers](https://nodeschool.io/#workshoppers)  
 [FreeCodeCamp](https://www.freecodecamp.org)  
 [The Javascript Curriculum](https://github.com/excellalabs/the-javascript-curriculum#the-javascript-curriculum)  
