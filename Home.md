@@ -6,11 +6,7 @@
 
 ### Small Projects/Homework/Class ideas:
 #### Beginner
-Implement a train station model (OOD/TDD):
-- There is a station
-- Trains can arrive and depart
-- Passengers can move from the station to the platform and then board the train
-- Bad weather can delay the train   
+[Train Station](https://github.com/themyscira/themyscira/wiki/Project:-Train-Station)  
 
 Implement an airport model (OOD/TDD):
 - There is an airport
