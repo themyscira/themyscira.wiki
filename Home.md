@@ -11,11 +11,11 @@
 [Restaurant](https://github.com/themyscira/themyscira/wiki/Project:-Restaurant)   
 
 #### Intermediate
+[Bank](Bank ) 
 [RockPaperScissors(LizardSpock)](https://github.com/themyscira/themyscira/wiki/Project:-RockPaperScissors)   
 Clone a well known website: twitter, instagram, yelp etc  
 Card game: Poker, Blackjack  
 [Tic-Tac-Toe](https://github.com/themyscira/themyscira/wiki/Project:-Tic-Tac-Toe)  
-Bank  
 News Feed  
 
 #### Mixed Level
