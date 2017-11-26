@@ -9,6 +9,6 @@ Bonus:
 
 Notes:  
 - Can be implemented as a full app with a beautiful GUI, as a text-based cli app, or by creating and manipulating objects directly in a REPL like irb.   
-- Try to test-drive everything.
+- Try to test-drive everything (ensure your tests do not send actual texts).
 
 (this project is based on this [Makers Academy challenge](https://github.com/makersacademy/takeaway-challenge#takeaway-challenge))
