@@ -16,7 +16,7 @@
 Clone a well known website: twitter, instagram, yelp etc  
 Card game: Poker, Blackjack  
 [Tic-Tac-Toe](https://github.com/themyscira/themyscira/wiki/Project:-Tic-Tac-Toe)  
-News Feed  
+[News Feed](https://github.com/themyscira/themyscira/wiki/Project:-News-Feed)  
 
 #### Mixed Level
 [Exercism](http://exercism.io/)   
