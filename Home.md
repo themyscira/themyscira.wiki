@@ -13,7 +13,8 @@
 #### Intermediate
 [Bank](https://github.com/themyscira/themyscira/wiki/Project:-Bank)   
 [RockPaperScissors(LizardSpock)](https://github.com/themyscira/themyscira/wiki/Project:-RockPaperScissors)   
-Clone a well known website: twitter, instagram, yelp etc  
+[InstaClone](https://github.com/themyscira/themyscira/wiki/Project:-InstaClone)  
+Clone a well known website: twitter, yelp etc  
 Card game: Poker, Blackjack  
 [Tic-Tac-Toe](https://github.com/themyscira/themyscira/wiki/Project:-Tic-Tac-Toe)  
 [News Feed](https://github.com/themyscira/themyscira/wiki/Project:-News-Feed)  
