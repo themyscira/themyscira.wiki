@@ -6,5 +6,8 @@ Build a clone of Instagram:
 - Users can follow others
 - And whatever else Instagram does
 
+Bonus:
+- Try to make you app look like the real deal
+
 Notes:
 - Test drive always
