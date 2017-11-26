@@ -2,24 +2,18 @@
 [Ruby](https://github.com/themyscira/themyscira/wiki/Ruby)  
 [Node/JS](https://github.com/themyscira/themyscira/wiki/Node-&-JS)  
 [General](https://github.com/themyscira/themyscira/wiki/General)  
-[Mathematics](https://github.com/themyscira/themyscira/wiki/Mathematics-(Python))  
+[Cool](https://github.com/themyscira/themyscira/wiki/Mathematics-(Python))  
 
 ### Small Projects/Homework/Class ideas:
 #### Beginner
+[Chatbot](https://github.com/themyscira/themyscira/wiki/Project:-Chatbot)  
+[Airport](https://github.com/themyscira/themyscira/wiki/Project:-Airport)  
 [Train Station](https://github.com/themyscira/themyscira/wiki/Project:-Train-Station)  
-
-Implement an airport model (OOD/TDD):
-- There is an airport
-- Planes can land and take off
-- Passengers can enter the airport and then board the plane
-- Bad weather can affect landing and take-off  
-
 [Restaurant](https://github.com/themyscira/themyscira/wiki/Project:-Restaurant)   
 
-Chatbot  
 #### Intermediate
-Clone a well known website: twitter, instagram, yelp etc  
 RockPaperScissors(LizardSpock): Human vs Computer / Multiplayer   
+Clone a well known website: twitter, instagram, yelp etc  
 Card game: Poker, Blackjack  
 Tic-Tac-Toe  
 Bank  
