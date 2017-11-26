@@ -18,3 +18,5 @@ User: Isn't x great?
 Bot: Meh, I think x is overrated
 ```
 )
+
+(this project is based on this [Makers Academy challenge](https://github.com/makersacademy/chatterbox-challenge))
