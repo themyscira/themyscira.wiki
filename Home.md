@@ -4,7 +4,7 @@
 [General](https://github.com/themyscira/themyscira/wiki/General)  
 [Mathematics](https://github.com/themyscira/themyscira/wiki/Mathematics-(Python))  
 
-### Homework/Class ideas:
+### Small Projects/Homework/Class ideas:
 #### Beginner
 Implement a train station model (OOD/TDD):
 - There is a station
@@ -18,11 +18,7 @@ Implement an airport model (OOD/TDD):
 - Passengers can enter the airport and then board the plane
 - Bad weather can affect landing and take-off  
 
-Implement a restaurant (OOD/TDD):
-- There is a restaurant
-- It has a menu
-- Customers can view the menu and select items
-- Customers can see their bill  
+[Restaurant](https://github.com/themyscira/themyscira/wiki/Project:-Restaurant)   
 
 Chatbot  
 #### Intermediate
