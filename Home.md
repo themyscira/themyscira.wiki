@@ -11,7 +11,7 @@
 [Restaurant](https://github.com/themyscira/themyscira/wiki/Project:-Restaurant)   
 
 #### Intermediate
-[Bank](Bank ) 
+[Bank](https://github.com/themyscira/themyscira/wiki/Project:-Bank)   
 [RockPaperScissors(LizardSpock)](https://github.com/themyscira/themyscira/wiki/Project:-RockPaperScissors)   
 Clone a well known website: twitter, instagram, yelp etc  
 Card game: Poker, Blackjack  
