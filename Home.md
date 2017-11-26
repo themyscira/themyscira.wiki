@@ -1,7 +1,7 @@
 ### Learning resources:
 [Ruby](https://github.com/themyscira/themyscira/wiki/Ruby)  
 [Node/JS](https://github.com/themyscira/themyscira/wiki/Node-&-JS)  
-[General](https://github.com/themyscira/themyscira/wiki/General)  
+[Miscellaneous](https://github.com/themyscira/themyscira/wiki/General)  
 
 ### Small Projects/Homework/Class ideas:
 #### Beginner
