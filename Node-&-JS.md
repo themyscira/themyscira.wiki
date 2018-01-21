@@ -6,11 +6,13 @@
 [Javascript Is Sexy](http://javascriptissexy.com/how-to-learn-javascript-properly/)   
 [NodeJS Beginner's Guide](http://nodeguide.com/beginner.html)  
 [Absolute Beginner's Guide to Node](https://blog.codeship.com/node-js-tutorial/)  
+[Interactive CLI App - Hello World](https://www.smashingmagazine.com/2017/03/interactive-command-line-application-node-js/#hello-world) 
 #### Intermediate
 [RisingStack Bootcamp](https://github.com/RisingStack/risingstack-bootcamp#risingstack-bootcamp)   
 [JS Exercises](https://github.com/kolodny/exercises)  
 [Mixu's Node Book](http://book.mixu.net/node/index.html)  
 [Node Beginner Book](https://www.nodebeginner.org/)  
+[Interactive CLI App](https://scotch.io/tutorials/build-an-interactive-command-line-application-with-nodejs) 
 #### Further
 [Must-Watch JS Videos](https://github.com/bolshchikov/js-must-watch)   
 [JS Assessment](https://github.com/rmurphey/js-assessment#a-test-driven-js-assessment)  
